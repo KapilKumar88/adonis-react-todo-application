@@ -1,4 +1,4 @@
-# Adonis React Todo Application
+# Adonis React Todo Application ![Status: completed](https://img.shields.io/badge/status-completed-brightgreen)
 
 A full-stack Todo application built with **AdonisJS 6 (TypeScript)** for the backend and **React (Vite, TypeScript, shadcn-ui, Tailwind CSS)** for the frontend.
 
